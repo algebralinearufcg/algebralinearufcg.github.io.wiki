@@ -11,3 +11,4 @@
 |Atualização: [Versão 3.5.2](https://github.com/algebralinearufcg/algebralinearufcg.github.io/wiki/Vers%C3%A3o-3.5.2)|
 |Atualização: [Versão 3.5.3](https://github.com/algebralinearufcg/algebralinearufcg.github.io/wiki/Vers%C3%A3o-3.5.3)|
 |Atualização: [Versão 3.5.5](https://github.com/algebralinearufcg/algebralinearufcg.github.io/wiki/Vers%C3%A3o-3.5.5)|
+|Atualização: [Versão 3.5.9](https://github.com/algebralinearufcg/algebralinearufcg.github.io/wiki/Vers%C3%A3o-3.5.9)|
